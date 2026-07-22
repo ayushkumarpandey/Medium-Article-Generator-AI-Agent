@@ -1,0 +1,1 @@
+RAG stands for Retrieval, Augmentation, Generation and is used in AI and machine learning
